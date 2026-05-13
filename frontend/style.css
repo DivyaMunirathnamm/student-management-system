@@ -1,0 +1,33 @@
+body{
+    background: linear-gradient(to right,#1e3c72,#2a5298);
+    min-height:100vh;
+    font-family: Arial, sans-serif;
+}
+
+h1{
+    color:white;
+    font-weight:bold;
+}
+
+.card{
+    border:none;
+    border-radius:20px;
+}
+
+.form-control{
+    padding:12px;
+    border-radius:10px;
+}
+
+.btn-primary{
+    padding:12px;
+    border-radius:10px;
+    font-size:18px;
+}
+
+.table-container{
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
